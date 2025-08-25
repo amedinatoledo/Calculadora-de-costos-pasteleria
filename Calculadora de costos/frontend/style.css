@@ -1,0 +1,12 @@
+body {
+    background-color: #f4f0e8; /* Color de fondo tipo cafetería */
+}
+
+.container {
+    margin-top: 20px;
+}
+
+h1, h2 {
+    color: #8b4513; /* Color marrón para títulos */
+    text-align: center;
+}
